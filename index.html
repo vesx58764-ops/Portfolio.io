@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Software Engineer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+
+section{
+    padding:80px 0;
+}
+
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+
+.title h2{
+    font-size:35px;
+    color:#0f172a;
+}
+
+
+.title p{
+    color:#64748b;
+}
+
+
+
+/* =========================
+ NAVBAR
+========================= */
+
+
+header{
+
+    background:#0f172a;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+
+}
+
+
+nav{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+
+}
+
+
+.logo{
+
+    color:white;
+    font-size:25px;
+    font-weight:700;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+
+}
+
+
+nav ul li{
+
+    margin-left:25px;
+
+}
+
+
+nav ul li a{
+
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+
+}
+
+
+nav ul li a:hover{
+
+    color:#38bdf8;
+
+}
+
+
+
+#theme{
+
+    cursor:pointer;
+    color:white;
+    margin-left:20px;
+
+}
+
+
+
+
+/* =========================
+ HERO
+========================= */
+
+
+.hero{
+
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a);
+
+    color:white;
+
+}
+
+
+.hero-content{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.hero-text{
+
+    width:55%;
+
+}
+
+
+.hero-text h1{
+
+    font-size:50px;
+
+}
+
+
+.hero-text span{
+
+    color:#38bdf8;
+
+}
+
+
+.hero-text h3{
+
+    margin:15px 0;
+    font-size:25px;
+
+}
+
+
+.hero-text p{
+
+    color:#cbd5e1;
+    line-height:1.8;
+
+}
+
+
+.btn{
+
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+
+}
+
+
+
+.profile img{
+
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+
+}
+
+
+
+
+
+/* =========================
+ ABOUT
+========================= */
+
+
+.about{
+
+    text-align:center;
+
+}
+
+
+.about p{
+
+    max-width:850px;
+    margin:auto;
+    line-height:2;
+}
+
+
+
+
+
+/* =========================
+ SKILLS
+========================= */
+
+
+.skill-box{
+
+    margin-bottom:25px;
+
+}
+
+
+.skill-name{
+
+    display:flex;
+    justify-content:space-between;
+
+}
+
+
+.progress{
+
+    background:#e2e8f0;
+    height:12px;
+    border-radius:20px;
+
+}
+
+
+.progress span{
+
+    display:block;
+    height:100%;
+    background:#2563eb;
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+/* =========================
+ EXPERIENCE
+========================= */
+
+
+.timeline{
+
+    border-left:4px solid #2563eb;
+    padding-left:30px;
+
+}
+
+
+.timeline-item{
+
+    margin-bottom:40px;
+
+}
+
+
+.timeline-item h3{
+
+    color:#2563eb;
+
+}
+
+
+
+
+
+/* =========================
+ PROJECT
+========================= */
+
+
+.projects{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+
+}
+
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px #00000010;
+    transition:.4s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.card h3{
+
+    color:#2563eb;
+    margin-bottom:15px;
+
+}
+
+
+
+.tags span{
+
+    background:#dbeafe;
+    color:#1d4ed8;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+
+}
+
+
+
+
+
+/* =========================
+ CONTACT
+========================= */
+
+
+form{
+
+    max-width:600px;
+    margin:auto;
+
+}
+
+
+input,textarea{
+
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+
+}
+
+
+button{
+
+    padding:12px 30px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+
+
+/* DARK MODE */
+
+
+.dark{
+
+    background:#020617;
+    color:white;
+
+}
+
+
+.dark .card{
+
+    background:#1e293b;
+
+}
+
+
+.dark .title h2{
+
+    color:white;
+
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:900px){
+
+
+.hero-content{
+
+    flex-direction:column;
+
+}
+
+
+.hero-text{
+
+    width:100%;
+    text-align:center;
+
+}
+
+
+.projects{
+
+grid-template-columns:1fr;
+
+}
+
+
+nav ul{
+
+display:none;
+
+}
+
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+DevPortfolio
+</div>
+
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+
+<div id="theme">
+🌙
+</div>
+
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+
+<div class="container hero-content">
+
+
+<div class="hero-text">
+
+
+<h1>
+Hello, I'm
+<span>Software Engineer</span>
+</h1>
+
+
+<h3>
+Full Stack Developer
+</h3>
+
+
+<p>
+
+I design and develop scalable software applications,
+web platforms and backend systems with modern technologies.
+
+</p>
+
+
+<a class="btn" href="#">
+Download CV
+</a>
+
+
+</div>
+
+
+
+<div class="profile">
+
+<img src="https://via.placeholder.com/300">
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ABOUT -->
+
+
+<section id="about">
+
+<div class="container">
+
+<div class="title">
+
+<h2>About Me</h2>
+
+</div>
+
+
+<div class="about">
+
+<p>
+
+Professional Software Engineer with experience in
+frontend development, backend architecture,
+database systems and software engineering practices.
+Passionate about creating efficient and user-friendly solutions.
+
+</p>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<!-- SKILLS -->
+
+
+<section id="skills">
+
+
+<div class="container">
+
+
+<div class="title">
+
+<h2>Technical Skills</h2>
+
+</div>
+
+
+
+<div class="skill-box">
+
+<div class="skill-name">
+<span>JavaScript</span>
+<span>90%</span>
+</div>
+
+<div class="progress">
+<span style="width:90%"></span>
+</div>
+
+</div>
+
+
+
+
+<div class="skill-box">
+
+<div class="skill-name">
+<span>Backend Development</span>
+<span>85%</span>
+</div>
+
+<div class="progress">
+<span style="width:85%"></span>
+</div>
+
+</div>
+
+
+
+
+<div class="skill-box">
+
+<div class="skill-name">
+<span>Database Design</span>
+<span>80%</span>
+</div>
+
+<div class="progress">
+<span style="width:80%"></span>
+</div>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<!-- EXPERIENCE -->
+
+
+<section id="experience">
+
+
+<div class="container">
+
+
+<div class="title">
+
+<h2>Experience</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<h3>
+Software Engineer
+</h3>
+
+<p>
+Developed enterprise applications,
+APIs and database solutions.
+</p>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<h3>
+Junior Developer
+</h3>
+
+<p>
+Built responsive web applications
+and maintained software systems.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- PROJECT -->
+
+
+<section id="projects">
+
+
+<div class="container">
+
+
+<div class="title">
+
+<h2>Projects</h2>
+
+</div>
+
+
+
+<div class="projects">
+
+
+<div class="card">
+
+<h3>E-Commerce Platform</h3>
+
+<p>
+Full stack shopping platform with
+authentication and payment features.
+</p>
+
+<div class="tags">
+
+<span>PHP</span>
+<span>MySQL</span>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>Management System</h3>
+
+<p>
+Business management application
+with dashboard and reporting.
+</p>
+
+
+<div class="tags">
+
+<span>React</span>
+<span>API</span>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+<h3>AI Application</h3>
+
+<p>
+Machine learning based intelligent
+software solution.
+</p>
+
+
+<div class="tags">
+
+<span>Python</span>
+<span>AI</span>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact">
+
+
+<div class="container">
+
+
+<div class="title">
+
+<h2>Contact Me</h2>
+
+</div>
+
+
+
+<form>
+
+
+<input placeholder="Your Name">
+
+
+<input placeholder="Email">
+
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+
+<button>
+Send Message
+</button>
+
+
+</form>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+© 2026 Software Engineer Portfolio
+
+</footer>
+
+
+
+
+
+
+<script>
+
+
+// Dark Mode
+
+document.getElementById("theme")
+.onclick=function(){
+
+document.body.classList.toggle("dark");
+
+};
+
+
+
+// Animation
+
+window.onload=function(){
+
+document.querySelectorAll("section")
+.forEach(sec=>{
+
+sec.style.opacity=1;
+
+});
+
+};
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
